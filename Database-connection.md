@@ -1,0 +1,1 @@
+gradle wrapper --gradle-version 6.2 --distribution-type all
